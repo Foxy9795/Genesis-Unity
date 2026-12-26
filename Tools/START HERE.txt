@@ -1,0 +1,18 @@
+GENESIS 2.0.6  |  WINDOWS EDITION
+
+1. Extract the entire archive.
+2. Open Genesis.exe from the extracted folder.
+3. Choose Play Complete Campaign to open The River Crown story, or choose
+   Native 3D Conquest or Native 3D Sandbox for the native Unity simulation.
+
+Complete Campaign uses the local Microsoft Edge WebView2 Runtime. The game
+files are bundled. The ten story chapters unlock in order and save to a
+dedicated checkpoint. Use Quick Save to keep progress between chapter ends.
+
+In Native 3D, use Esc for the campaign menu. Save checkpoint saves your
+campaign. Continue Native loads it from the title screen and tries the
+previous checkpoint if the latest file is damaged.
+
+Use the top-right Fullscreen control or press Alt + Enter.
+
+See README.md for controls and credits.
